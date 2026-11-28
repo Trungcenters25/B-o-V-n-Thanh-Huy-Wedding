@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c3221">
+  <title>Thiệp cưới | Bảo Vân & Thanh Huy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    /* BẢNG MÀU SONG HỶ XANH: xanh rừng #113923 · xanh sage #779779 · kem #f6f5eb.
+   Giữ nguyên bố cục, nội dung, ảnh và JavaScript của file đã chốt. */
+    :root {
+      --cream: #f6f5eb;
+      --brown: #113923;
+      --gold: #779779;
+      --muted: #718574;
+      --white: #fff;
+      --line: #c8d8c6
+    }
+
+    .wedding-heart {
+      color: #779779;
+      font-size: 28px;
+      display: inline-block;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-weight: 300;
+      line-height: 1.8
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      line-height: 1.25
+    }
+
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 500
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit
+    }
+
+    button {
+      cursor: pointer
+    }
+
+    .script {
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400
+    }
+
+    .eyebrow {
+      font-size: .8rem;
+      letter-spacing: .28em;
+      text-transform: uppercase
+    }
+
+    .center {
+      text-align: center
+    }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto
+    }
+
+    .btn {
+      display: inline-block;
+      border: 1px solid var(--brown);
+      background: var(--brown);
+      color: white;
+      padding: 12px 28px;
+      letter-spacing: .08em;
+      border-radius: 2px;
+      transition: .25s
+    }
+
+    .btn:hover {
+      background: var(--gold);
+      border-color: var(--gold)
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--brown)
+    }
+
+    .btn-outline:hover {
+      color: white
+    }
+
+    .section {
+      padding: 95px 0
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 46px
+    }
+
+    .section-head .script {
+      color: var(--gold);
+      font-size: 3rem;
+      line-height: 1.4
+    }
+
+    .divider {
+      width: 70px;
+      height: 1px;
+      background: var(--gold);
+      margin: 26px auto
+    }
+
+    .hero {
+      min-height: 100svh;
+      background: linear-gradient(180deg, rgba(5, 34, 19, .48), rgba(5, 34, 19, .62)), url('images/cover.jpg') center/cover, linear-gradient(135deg, #133e29, #809e83);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      padding: 80px 20px
+    }
+
+    .hero-content {
+      animation: rise 1.3s ease both
+    }
+
+    .hero h1 {
+      font-size: clamp(4rem, 9vw, 8.3rem);
+      line-height: 1.1;
+      margin: 20px 0;
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400
+    }
+
+    .hero .date {
+      font-family: 'Playfair Display', serif;
+      letter-spacing: .22em;
+      font-size: 1.35rem
+    }
+
+    .hero .scroll {
+      position: absolute;
+      bottom: 30px;
+      left: 0;
+      right: 0;
+      letter-spacing: .2em;
+      font-size: .7rem
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      justify-content: center;
+      gap: 26px;
+      flex-wrap: wrap;
+      background: #f6f5ebed;
+      padding: 14px 12px;
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid #d4e0d1;
+      font-size: .76rem;
+      letter-spacing: .07em
+    }
+
+    .nav a:hover {
+      color: var(--gold)
+    }
+
+    .intro {
+      background: #fffdf5
+    }
+
+    .invite {
+      max-width: 800px;
+      margin: auto;
+      text-align: center
+    }
+
+    .invite .script {
+      font-size: 3rem;
+      color: var(--gold)
+    }
+
+    .names {
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      font-family: 'Playfair Display', serif;
+      line-height: 1.5
+    }
+
+    .names span {
+      font-family: 'Great Vibes', cursive;
+      color: var(--gold);
+      font-size: 1.15em
+    }
+
+    .parents {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin: 40px 0
+    }
+
+    .parents>div {
+      border-top: 1px solid var(--line);
+      padding-top: 22px
+    }
+
+    .parents h3 {
+      font-size: 1.3rem
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center
+    }
+
+    .details-photo {
+      height: 560px;
+      background: url('images/couple-1.jpg') center/cover, linear-gradient(135deg, #abc2a9, #4d795c);
+      box-shadow: 22px 22px 0 #d4e2d0
+    }
+
+    .details-copy {
+      text-align: center
+    }
+
+    .details-copy .day {
+      font-size: 5.6rem;
+      font-family: 'Playfair Display', serif;
+      line-height: 1
+    }
+
+    .details-copy .month {
+      font-size: 1.4rem;
+      letter-spacing: .14em
+    }
+
+    .details-copy .time {
+      margin: 26px 0
+    }
+
+    .location {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem
+    }
+
+    .story {
+      background: #e0eade;
+      text-align: center
+    }
+
+    .story p {
+      max-width: 670px;
+      margin: 0 auto 24px
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      display: block;
+      cursor: pointer;
+      transition: transform .3s
+    }
+
+    .gallery .item {
+      overflow: hidden;
+      background: #c6d8c3
+    }
+
+    .gallery .item:hover img {
+      transform: scale(1.05)
+    }
+
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      text-align: center
+    }
+
+    .schedule article {
+      border: 1px solid var(--line);
+      padding: 30px 12px
+    }
+
+    .schedule .time {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #537b5c
+    }
+
+    .countdown {
+      background: #cedfc9;
+      text-align: center
+    }
+
+    .count-grid {
+      display: flex;
+      justify-content: center;
+      gap: clamp(12px, 4vw, 45px);
+      margin-top: 24px
+    }
+
+    .count-grid strong {
+      font-family: 'Playfair Display', serif;
+      display: block;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 400;
+      line-height: 1.4
+    }
+
+    .count-grid span {
+      font-size: .7rem;
+      letter-spacing: .15em;
+      text-transform: uppercase
+    }
+
+    .rsvp {
+      background: #fffdf5
+    }
+
+    .rsvp form {
+      max-width: 560px;
+      margin: auto;
+      display: grid;
+      gap: 14px
+    }
+
+    .field {
+      width: 100%;
+      border: 1px solid #bed0bd;
+      padding: 15px;
+      background: white;
+      color: var(--brown);
+      border-radius: 0
+    }
+
+    .field:focus {
+      outline: 1px solid var(--gold)
+    }
+
+    textarea.field {
+      resize: vertical;
+      min-height: 110px
+    }
+
+    .gift {
+      background: #e5ecdf
+    }
+
+    .gift-card {
+      border: 1px solid var(--line);
+      padding: 35px;
+      max-width: 500px;
+      margin: auto;
+      text-align: center
+    }
+
+    .gift-card h3 {
+      font-size: 1.6rem
+    }
+
+    .thankyou {
+      text-align: center;
+      background: #fffdf5
+    }
+
+    .thankyou .script {
+      font-size: 5rem;
+      color: var(--gold)
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: .75rem;
+      background: var(--brown);
+      color: white
+    }
+
+    .music {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 10;
+      border: 0;
+      background: var(--brown);
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      box-shadow: 0 5px 20px #0003;
+      font-size: 1.2rem
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: #000b;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 20;
+      padding: 20px
+    }
+
+    .modal.show {
+      display: flex
+    }
+
+    .modal-panel {
+      background: var(--cream);
+      padding: 35px;
+      width: min(430px, 100%);
+      text-align: center;
+      position: relative
+    }
+
+    .close {
+      position: absolute;
+      right: 12px;
+      top: 8px;
+      background: none;
+      border: 0;
+      font-size: 1.7rem;
+      color: var(--brown)
+    }
+
+    .lightbox img {
+      max-width: 95vw;
+      max-height: 90vh;
+      object-fit: contain
+    }
+
+    .lightbox .close {
+      color: white;
+      right: 25px;
+      top: 12px
+    }
+
+    .qr {
+      width: 210px;
+      max-width: 100%;
+      margin: 10px auto
+    }
+
+    .notice {
+      font-size: .8rem;
+      color: var(--muted)
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(30px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @media(max-width:720px) {
+      .section {
+        padding: 70px 0
+      }
+
+      .nav {
+        gap: 12px;
+        font-size: .63rem
+      }
+
+      .parents,
+      .details {
+        grid-template-columns: 1fr
+      }
+
+      .details {
+        gap: 40px
+      }
+
+      .details-photo {
+        height: 420px;
+        box-shadow: 10px 10px 0 #d4e2d0
+      }
+
+      .gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px
+      }
+
+      .gallery img {
+        height: 255px
+      }
+
+      .schedule {
+        grid-template-columns: 1fr;
+        gap: 12px
+      }
+
+      .hero h1 {
+        font-size: 4.6rem
+      }
+
+      .parents {
+        gap: 5px
+      }
+    }
+
+    /* HIỆU ỨNG CSS ĐƯỢC GỘP TỪ effects.css */
+    /* Wedding invitation — visual effects layer
+   Place this file next to thiep-cuoi.html.
+   The main layout styles remain inside the HTML file. */
+    /* Hiển thị ảnh đúng tỷ lệ gốc */
+    .details-photo {
+      width: 100%;
+      height: auto !important;
+      min-height: 0;
+      background: none;
+      overflow: hidden;
+    }
+
+    .details-photo .photo-render {
+      width: 100%;
+      height: auto !important;
+      object-fit: contain;
+      position: static !important;
+      display: block;
+    }
+
+    /* ALBUM ẢNH CƯỚI - GIỮ NGUYÊN TỶ LỆ ẢNH */
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      align-items: start;
+    }
+
+    .gallery .item {
+      overflow: hidden;
+      border-radius: 4px;
+      background: transparent;
+    }
+
+    .gallery .gallery-frame {
+      width: 100%;
+      height: auto !important;
+      aspect-ratio: auto !important;
+      overflow: visible;
+    }
+
+    .gallery .gallery-frame img {
+      display: block;
+      width: 100%;
+      height: auto !important;
+      max-height: none !important;
+      object-fit: contain !important;
+      object-position: center;
+    }
+
+    /* Điện thoại */
+    @media (max-width: 720px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+    }
+
+
+    /* Giao diện điện thoại */
+    @media (max-width: 720px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+    }
+
+    /* Entrance animations */
+    @keyframes wedding-reveal {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 34px, 0);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    @keyframes wedding-photo-reveal {
+      from {
+        opacity: 0;
+        transform: translate3d(-22px, 0, 0) scale(0.97);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    @keyframes wedding-shimmer {
+      from {
+        background-position: 200% center;
+      }
+
+      to {
+        background-position: -200% center;
+      }
+    }
+
+    @keyframes wedding-float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
+    @keyframes wedding-pulse {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(104, 149, 107, .24), 0 8px 24px rgba(0, 0, 0, .13);
+      }
+
+      50% {
+        box-shadow: 0 0 0 10px rgba(104, 149, 107, 0), 0 8px 24px rgba(0, 0, 0, .13);
+      }
+    }
+
+    @keyframes wedding-modal-in {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(.96);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes wedding-scroll-cue {
+
+      0%,
+      100% {
+        transform: translateY(0);
+        opacity: .65;
+      }
+
+      50% {
+        transform: translateY(9px);
+        opacity: 1;
+      }
+    }
+
+    .music {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #113923;
+      color: #fff;
+      border: 1px solid #d4e2d0;
+      font-size: 22px;
+      cursor: pointer;
+      z-index: 9999;
+    }
+
+    .music.is-playing {
+      animation: musicRotate 5s linear infinite;
+    }
+
+    @keyframes musicRotate {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Scroll-triggered fades (only hidden after JS successfully initializes). */
+    .js-effects .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(34px);
+      transition: opacity .85s ease, transform .85s cubic-bezier(.2, .7, .25, 1);
+    }
+
+    .js-effects .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .js-effects .details-photo.reveal-on-scroll {
+      transform: translateX(-22px) scale(.97);
+    }
+
+    .js-effects .details-photo.reveal-on-scroll.is-visible {
+      transform: translateX(0) scale(1);
+    }
+
+    .js-effects .gallery .item.reveal-on-scroll:nth-child(2),
+    .js-effects .schedule article.reveal-on-scroll:nth-child(2) {
+      transition-delay: .12s;
+    }
+
+    .js-effects .gallery .item.reveal-on-scroll:nth-child(3),
+    .js-effects .schedule article.reveal-on-scroll:nth-child(3) {
+      transition-delay: .24s;
+    }
+
+    .js-effects .gallery .item.reveal-on-scroll:nth-child(5) {
+      transition-delay: .12s;
+    }
+
+    .js-effects .gallery .item.reveal-on-scroll:nth-child(6) {
+      transition-delay: .24s;
+    }
+
+    /* Hero: subtle light and floating lettering. */
+    .hero {
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 50% 70%, rgba(210, 234, 201, .12), transparent 58%);
+    }
+
+    .hero h1 {
+      text-shadow: 0 4px 30px rgba(0, 0, 0, .2);
+    }
+
+    .hero .scroll {
+      animation: wedding-scroll-cue 2.5s ease-in-out infinite;
+    }
+
+    .hero .divider {
+      box-shadow: 0 0 14px rgba(255, 255, 255, .55);
+    }
+
+    /* Gentle section ornament glow. */
+    .section-head .script,
+    .invite>.script,
+    .thankyou .script {
+      background: linear-gradient(105deg, #53795c 15%, #a4bda0 45%, #53795c 75%);
+      background-size: 210% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: wedding-shimmer 9s linear infinite;
+    }
+
+    .divider {
+      transition: width .6s ease;
+    }
+
+    .section:hover .divider {
+      width: 95px;
+    }
+
+    /* Gallery hover with a cinematic zoom and warmer overlay. */
+    .gallery .item {
+      position: relative;
+      box-shadow: 0 10px 25px rgba(18, 56, 32, .09);
+      transition: box-shadow .4s ease, transform .4s ease;
+    }
+
+    .gallery .item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(9, 43, 24, .30));
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .4s;
+    }
+
+    .gallery .item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 35px rgba(18, 56, 32, .18);
+    }
+
+    .gallery .item:hover::after {
+      opacity: 1;
+    }
+
+    .gallery img {
+      transition: transform .8s cubic-bezier(.2, .7, .2, 1) !important;
+    }
+
+    .gallery .item:hover img {
+      transform: scale(1.09);
+    }
+
+    /* Event schedule cards and actions. */
+    .schedule article {
+      position: relative;
+      background: rgba(255, 255, 255, .32);
+      transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+
+    .schedule article:hover {
+      transform: translateY(-7px);
+      border-color: var(--gold);
+      box-shadow: 0 15px 30px rgba(18, 56, 32, .13);
+    }
+
+    .btn {
+      position: relative;
+      overflow: hidden;
+      transition: background .3s, border-color .3s, color .3s, transform .3s, box-shadow .3s;
+    }
+
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, .27) 50%, transparent 80%);
+      transform: translateX(-130%);
+      transition: transform .7s;
+      pointer-events: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(18, 56, 32, .16);
+    }
+
+    .btn:hover::after {
+      transform: translateX(130%);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .nav a {
+      position: relative;
+      transition: color .25s ease;
+    }
+
+    .nav a::after {
+      content: '';
+      position: absolute;
+      height: 1px;
+      width: 0;
+      background: var(--gold);
+      bottom: -5px;
+      left: 50%;
+      transition: width .35s ease, left .35s ease;
+    }
+
+    .nav a:hover::after {
+      width: 100%;
+      left: 0;
+    }
+
+    /* Modal opening + floating music control. */
+    .modal.show .modal-panel {
+      animation: wedding-modal-in .35s ease both;
+    }
+
+    .lightbox.show img {
+      animation: wedding-modal-in .35s ease both;
+    }
+
+    .music {
+      animation: wedding-pulse 3.3s ease-out infinite;
+      transition: transform .25s, background .25s;
+    }
+
+    .music:hover {
+      transform: scale(1.1);
+      background: var(--gold);
+    }
+
+    .music.is-playing {
+      background: var(--gold);
+      animation: wedding-float 2.6s ease-in-out infinite;
+    }
+
+    /* Form focus and accessibility */
+    .field {
+      transition: border-color .25s, box-shadow .25s, background .25s;
+    }
+
+    .field:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(104, 149, 107, .17);
+      background: #fbfff9;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 720px) {
+      .js-effects .reveal-on-scroll {
+        transform: translateY(20px);
+        transition-duration: .65s;
+      }
+
+      .js-effects .details-photo.reveal-on-scroll {
+        transform: translateY(20px);
+      }
+
+      .js-effects .details-photo.reveal-on-scroll.is-visible {
+        transform: none;
+      }
+
+      .gallery .item:hover,
+      .schedule article:hover {
+        transform: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+
+      .js-effects .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+
+    /* ===== CHỌN ẢNH TẠI 8 KHUNG: 2 ẢNH LỚN + 6 ẢNH ALBUM ===== */
+    .photo-edit-box {
+      min-width: 0;
+    }
+
+    .details-photo {
+      position: relative;
+      overflow: hidden;
+      background-image: linear-gradient(135deg, #abc2a9, #4d795c);
+    }
+
+    .details-photo .photo-render {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .photo-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      color: #f6f5eb;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      text-align: center;
+      padding: 14px;
+      opacity: 0;
+    }
+
+    .photo-render.missing+.photo-fallback,
+    .gallery-frame img.missing+.photo-fallback {
+      opacity: 1;
+    }
+
+    .details-photo img.missing,
+    .gallery-frame img.missing {
+      opacity: 0;
+    }
+
+    .photo-upload-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 9px 12px;
+      text-align: center;
+      border: 1px dashed #789b7e;
+      background: #edf3ea;
+      color: #173d28;
+      cursor: pointer;
+      font-size: .78rem;
+      font-weight: 500;
+      line-height: 1.45;
+      transition: background .25s, border-color .25s;
+      position: relative;
+    }
+
+    .photo-upload-line:hover,
+    .photo-upload-line:focus-within {
+      background: #dceada;
+      border-color: #113923;
+    }
+
+    .photo-upload-line input[type=file] {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .photo-edit-box>.photo-upload-line {
+      margin-top: 16px;
+      box-shadow: 0 3px 12px #163d2710;
+    }
+
+    .gallery .item {
+      background: #d9e5d5;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-frame {
+      position: relative;
+      height: 390px;
+      overflow: hidden;
+      background: linear-gradient(140deg, #abc2a9, #65886f);
+    }
+
+    .gallery .gallery-frame img {
+      height: 100%;
+      object-fit: cover;
+      width: 100%;
+      display: block;
+    }
+
+    .gallery .gallery-frame .photo-fallback {
+      font-size: 1.1rem;
+    }
+
+    .gallery .item .photo-upload-line {
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .photo-export-panel {
+      margin: 32px auto 0;
+      border: 1px solid var(--line);
+      padding: 24px 18px;
+      text-align: center;
+      background: #f0f6ed;
+      border-radius: 6px;
+      max-width: 720px;
+    }
+
+    .photo-export-panel p {
+      margin: 0 0 12px;
+    }
+
+    .photo-export-panel .notice {
+      margin: 12px 0 0;
+    }
+
+    html[data-published="true"] .photo-edit-only {
+      display: none !important;
+    }
+
+    @media(max-width:720px) {
+      .gallery-frame {
+        height: 255px;
+      }
+
+      .photo-upload-line {
+        font-size: .7rem;
+        min-height: 43px;
+        padding: 6px 5px;
+      }
+
+      .photo-edit-box>.photo-upload-line {
+        margin-top: 11px;
+      }
+
+      .photo-export-panel {
+        margin-top: 24px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <button class="music" id="music-btn">♫</button>
+  <audio id="bg-music" autoplay loop preload="auto">
+    <source src="Beautiful In White.mp3" type="audio/mpeg">
+  </audio>
+  <!-- Đã cập nhật từ thiệp giấy: Bảo Vân - Thanh Huy, đám hỏi 29/11/2026 tại gia, tiệc cưới 19/12/2026 tại CB Diamonde Palace. Cần bổ sung giờ/địa chỉ đám hỏi, ảnh, nhạc và thông tin quà mừng. -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">The Wedding Of</div>
+      <h1>Bảo Vân <br>&amp;<br> Thanh Huy</h1>
+      <div class="divider" style="background:white"></div>
+      <p class="date">19 . 12 . 2026</p>
+      <p></p>
+    </div><a class="scroll" href="#invitation">CUỘN XUỐNG ↓</a>
+  </header>
+  <!-- <nav class="nav"><a href="#invitation">THIỆP MỜI</a><a href="#engagement">ĐÁM HỎI</a><a href="#details">TIỆC CƯỚI</a><a href="#rsvp">XÁC NHẬN</a><a href="#gift">QUÀ MỪNG</a></nav> -->
+  <section id="invitation" class="section intro">
+    <div class="container invite">
+      <p class="script">Save the Date</p>
+      <p class="eyebrow">Trân trọng kính mời</p>
+      <h2 class="names">Bảo Vân<span>&amp; </span> Thanh Huy</h2>
+      <p>Chúng mình trân trọng chia sẻ niềm vui trong lễ đính hôn và lễ thành hôn cùng gia đình, người thân và bạn bè.
+      </p>
+      <div class="parents">
+
+        <div>
+          <h3>Nhà gái</h3>
+          <p class="notice">D4-18, Khu TĐC Long Tuyền, P. Long Tuyền, TP. Cần Thơ</p>
+          <p>Ông: Huỳnh Lê Diệp<br>Bà: Nguyễn Thị Ngọc Trang</p>
+        </div>
+        <div>
+          <h3>Nhà trai</h3>
+          <p class="notice">Ấp Tân Long A, Tân Bình, TP. Cần Thơ</p>
+          <p>Ông: Mai Thanh Tịnh<br>Bà: Nguyễn Thị Bích Liên</p>
+        </div>
+      </div>
+      <p>Sự hiện diện của quý khách là niềm vinh hạnh và hạnh phúc của gia đình chúng tôi.</p>
+    </div>
+  </section>
+  <section id="engagement" class="section intro">
+    <div class="container details">
+      <div class="details-copy">
+        <p class="eyebrow">Engagement Ceremony</p>
+        <h2>Lễ Đính Hôn · Đám Hỏi</h2>
+        <div class="divider"></div>
+        <p>Chủ nhật</p>
+        <div class="day">29</div>
+        <div class="month">THÁNG 11 · 2026</div>
+        <p class="time">Tổ chức <b>tại gia</b></p>
+        <h3 class="location">Ngày vui của hai gia đình</h3>
+        <p>Giờ làm lễ và địa chỉ nhà tổ chức sẽ được cập nhật sau.</p>
+
+      </div>
+
+      <!-- ẢNH ĐÁM HỎI - THAY ĐƯỜNG DẪN SRC Ở ĐÂY -->
+      <div class="details-photo" role="group" aria-label="Ảnh lễ đính hôn Bảo Vân và Thanh Huy">
+
+        <img class="photo-render" src="AMI_7547.jpeg" loading="lazy">
+
+      </div>
+
+    </div>
+  </section>
+  <section id="details" class="section">
+    <div class="container details">
+
+      <!-- ẢNH TIỆC CƯỚI - THAY LINK ẢNH TẠI SRC -->
+      <div class="details-photo">
+        <img class="photo-render" src="AMI_6612 new.jpeg" loading="lazy">
+      </div>
+
+      <!-- THÔNG TIN TIỆC CƯỚI -->
+      <div class="details-copy">
+        <p class="eyebrow">Wedding Reception</p>
+        <h2>Tiệc Cưới</h2>
+        <div class="divider"></div>
+
+        <p>Thứ Bảy</p>
+        <div class="day">19</div>
+        <div class="month">THÁNG 12 · 2026</div>
+
+        <p class="time">Vào lúc <b>17:00</b></p>
+
+        <h3 class="location">CB Diamonde Palace</h3>
+
+        <p>
+          <b>Sảnh Diamond IV (Lầu 1)</b><br>
+          09A Lý Thái Tổ, P. Hưng Phú, TP. Cần Thơ
+        </p>
+
+        <a class="btn" target="_blank" rel="noopener noreferrer"
+          href="https://www.google.com/maps/search/?api=1&amp;query=CB+Diamonde+Palace+09A+Ly+Thai+To+Can+Tho">
+          CHỈ ĐƯỜNG
+        </a>
+
+        <p class="notice" style="margin-top:15px">
+          Lễ tại tư gia nhà trai: 9:30, thứ Bảy 19/12/2026.
+        </p>
+      </div>
+
+    </div>
+  </section>
+  <section class="section story">
+    <div class="container">
+      <div class="section-head"><span class="script">Our Story</span>
+        <h2>Câu chuyện tình yêu</h2>
+      </div>
+      <p>Giữa hàng triệu người trên thế giới, chúng mình thật may mắn vì đã tìm thấy nhau. Từ những cuộc gặp gỡ giản dị
+        đến hành trình cùng nhau trưởng thành, tình yêu đã đưa hai trái tim về chung một nhà.</p>
+      <p>Chúng mình rất mong được chia sẻ khoảnh khắc đặc biệt này cùng những người thân yêu.</p>
+    </div>
+  </section>
+
+  <section id="album" class="section">
+    <div class="container">
+
+      <div class="section-head">
+        <span class="script">Our Memories</span>
+        <h2>Album ảnh cưới</h2>
+        <p>Những khoảnh khắc đẹp nhất của chúng mình</p>
+      </div>
+
+      <div class="gallery">
+
+        <!-- ẢNH ALBUM 1 -->
+        <div class="item">
+          <div class="gallery-frame">
+            <img src="AMI_6540.jpeg" alt="Ảnh cưới 1" loading="lazy">
+          </div>
+        </div>
+
+        <!-- ẢNH ALBUM 2 -->
+        <div class="item">
+          <div class="gallery-frame">
+            <img src="AMI_6899.jpeg" alt="Ảnh cưới 2" loading="lazy">
+          </div>
+        </div>
+
+        <!-- ẢNH ALBUM 3 -->
+        <div class="item">
+          <div class="gallery-frame">
+            <img src="AMI_7000.jpeg" alt="Ảnh cưới 3" loading="lazy">
+          </div>
+        </div>
+
+        <!-- ẢNH ALBUM 4 -->
+        <div class="item">
+          <div class="gallery-frame">
+            <img src="AMI_6390.jpeg" alt="Ảnh cưới 4" loading="lazy">
+          </div>
+        </div>
+
+        <!-- ẢNH ALBUM 5 -->
+        <div class="item">
+          <div class="gallery-frame">
+            <img src="AMI_5986.jpeg" alt="Ảnh cưới 5" loading="lazy">
+          </div>
+        </div>
+
+        <!-- ẢNH ALBUM 6 -->
+        <div class="item">
+          <div class="gallery-frame">
+            <img src="AMI_6383.jpeg" alt="Ảnh cưới 6" loading="lazy">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="section intro">
+    <div class="container">
+      <div class="section-head"><span class="script">Our Celebration</span>
+        <h2>Những cột mốc quan trọng</h2>
+      </div>
+      <div class="schedule">
+        <article>
+          <div class="time">07:30</div>
+          <h3>Lễ Đính Hôn</h3>
+          <p>Chủ nhật· 29/11/2026<br> Tổ chức tại gia</p>
+        </article>
+        <article>
+          <div class="time">Bảo Vân</div>
+          <p><span class="wedding-heart">♥</span></p>
+          <div class="time">Thanh Huy</div>
+        </article>
+        <article>
+          <div class="time">17:00</div>
+          <h3>Tiệc Cưới</h3>
+          <p>Thứ Bảy, 19/12/2026<br>CB Diamonde Palace · Sảnh Diamond IV</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section countdown">
+    <div class="container">
+      <div class="section-head"><span class="script">Counting Down</span>
+        <h2>Đếm ngược đến ngày đính hôn</h2>
+      </div>
+      <div class="count-grid">
+        <div><strong id="days">00</strong><span>Ngày</span></div>
+        <div><strong id="hours">00</strong><span>Giờ</span></div>
+        <div><strong id="minutes">00</strong><span>Phút</span></div>
+        <div><strong id="seconds">00</strong><span>Giây</span></div>
+      </div>
+      <p id="count-message"></p>
+    </div>
+  </section>
+  <!-- <section id="gift" class="section gift"><div class="container"><div class="section-head"><span class="script">Wedding Gift</span><h2>Gửi quà mừng cưới</h2></div><div class="gift-card"><p>Sự hiện diện của bạn là món quà quý giá nhất. Nếu muốn gửi quà mừng từ xa, bạn có thể xem thông tin bên dưới.</p><button class="btn btn-outline" id="open-gift">XEM THÔNG TIN QUÀ MỪNG</button></div></div></section> -->
+  <section class="section thankyou">
+    <div class="container">
+      <div class="script">Thank you!</div>
+      <h2>Hẹn gặp bạn tại ngày vui của
+        <br>
+        chúng mình
+      </h2>
+      <p>Cảm ơn bạn đã dành những tình cảm tốt đẹp cho Bảo Vân & Thanh Huy.</p>
+    </div>
+  </section>
+  <footer class="footer">Made with ♡ · Bảo Vân & Thanh Huy</footer>
+  <div class="modal" id="gift-modal" role="dialog" aria-modal="true" aria-label="Thông tin quà mừng">
+    <div class="modal-panel"><button class="close" data-close aria-label="Đóng">×</button>
+      <p class="script" style="font-size:2.5rem;color:var(--gold)">Wedding Gift</p>
+      <h3>Thông tin chuyển khoản</h3>
+      <p>Thông tin tài khoản chưa được cung cấp.</p>
+    </div>
+  </div>
+  <div class="modal lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh cưới"><button
+      class="close" data-close aria-label="Đóng">×</button><img src="" alt="Ảnh cưới phóng to"></div>
+  <script>
+    // SỬA NGÀY CƯỚI Ở ĐÂY: yyyy-mm-ddThh:mm:ss+07:00
+    const weddingDate = new Date('2026-12-19T00:00:00+07:00'); // Đếm ngược tới ngày đám hỏi; chưa có giờ làm lễ
+    const pad = n => String(n).padStart(2, '0');
+    function countdown() {let ms = Math.max(0, weddingDate - new Date()); const d = Math.floor(ms / 86400000); ms %= 86400000; const h = Math.floor(ms / 3600000); ms %= 3600000; const m = Math.floor(ms / 60000); const s = Math.floor(ms % 60000 / 1000); for (const [id, val] of Object.entries({days: d, hours: h, minutes: m, seconds: s})) document.getElementById(id).textContent = pad(val); if (weddingDate <= new Date()) document.getElementById('count-message').textContent = 'Ngày lễ đính hôn đã đến!';} countdown(); setInterval(countdown, 1000);
+    const music = document.getElementById('bg-music'), musicBtn = document.getElementById('music-btn'); musicBtn.addEventListener('click', async () => {if (music.paused) {try {await music.play(); musicBtn.textContent = '❚❚';} catch (e) {alert('Hãy thêm file music/wedding.mp3 để bật nhạc.')} } else {music.pause(); musicBtn.textContent = '♫';} });
+    const giftModal = document.getElementById('gift-modal'); document.getElementById('open-gift').onclick = () => giftModal.classList.add('show');
+    const lightbox = document.getElementById('lightbox'); document.querySelectorAll('.gallery img').forEach(img => img.onclick = () => {lightbox.querySelector('img').src = img.src; lightbox.classList.add('show')}); document.querySelectorAll('[data-close]').forEach(btn => btn.onclick = () => btn.closest('.modal').classList.remove('show')); document.querySelectorAll('.modal').forEach(modal => modal.addEventListener('click', e => {if (e.target === modal) modal.classList.remove('show')})); document.addEventListener('keydown', e => {if (e.key === 'Escape') document.querySelectorAll('.modal').forEach(m => m.classList.remove('show'))});
+    document.getElementById('rsvp-form').addEventListener('submit', e => {e.preventDefault(); const form = e.currentTarget; const values = Object.fromEntries(new FormData(form).entries()); const saved = JSON.parse(localStorage.getItem('wedding-rsvps') || '[]'); saved.push({...values, at: new Date().toISOString()}); localStorage.setItem('wedding-rsvps', JSON.stringify(saved)); document.getElementById('form-message').textContent = 'Đã lưu lời nhắn trên trình duyệt này (bản demo).'; form.reset()});
+
+    // Hiệu ứng hiện dần khi cuộn, nội dung vẫn hiển thị nếu JS không chạy.
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const animated = document.querySelectorAll('.section-head, .invite > p, .invite > h2, .parents > div, .details-photo, .details-copy, .story .container > p, .gallery .item, .schedule article, .count-grid, .rsvp form, .gift-card, .thankyou .container');
+      animated.forEach(el => el.classList.add('reveal-on-scroll'));
+      document.documentElement.classList.add('js-effects');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold: 0.08, rootMargin: '0px 0px -25px 0px'});
+      animated.forEach(el => revealObserver.observe(el));
+    }
+    music.addEventListener('play', () => musicBtn.classList.add('is-playing'));
+    music.addEventListener('pause', () => musicBtn.classList.remove('is-playing'));
+
+    /* ===== CÔNG CỤ CHỌN ẢNH TRỰC TIẾP + XUẤT THIỆP KÈM ẢNH =====
+       Có thể thay từng ảnh tại ô Chọn ảnh. Chọn xong nhấn TẢI FILE HTML ĐÃ GẮN ẢNH.
+       Không cần máy chủ: 8 hình vừa chọn sẽ được nhúng vào chính file HTML được xuất. */
+    (function () {
+      'use strict';
+      const photoSlotKeys = ['engagement', 'wedding', 'album-1', 'album-2', 'album-3', 'album-4', 'album-5', 'album-6'];
+      const localKey = 'bao-van-thanh-huy-photos-v1';
+      const photoData = {};
+      const published = document.documentElement.dataset.published === 'true';
+      const status = document.getElementById('photo-save-status');
+      function showStatus(message) {if (status) status.textContent = message;}
+      function updatePhoto(slot, dataUrl) {
+        const img = document.querySelector('img[data-photo-slot="' + slot + '"]');
+        if (!img) return;
+        img.onload = () => img.classList.remove('missing');
+        img.onerror = () => img.classList.add('missing');
+        img.classList.remove('missing');
+        img.src = dataUrl;
+      }
+      // Nếu chưa có tập tin ảnh gốc, hiển thị nền xanh thay vì icon ảnh hỏng.
+      document.querySelectorAll('img[data-photo-slot]').forEach(img => {
+        img.addEventListener('error', () => img.classList.add('missing'));
+        img.addEventListener('load', () => img.classList.remove('missing'));
+        if (img.complete && img.naturalWidth === 0) img.classList.add('missing');
+      });
+      if (published) return; // Bản xuất hoàn chỉnh không hiển thị ô chọn ảnh.
+
+      try {
+        const saved = JSON.parse(localStorage.getItem(localKey) || '{}');
+        for (const slot of photoSlotKeys) {
+          if (typeof saved[slot] === 'string' && saved[slot].startsWith('data:image/')) {
+            photoData[slot] = saved[slot];
+            updatePhoto(slot, saved[slot]);
+          }
+        }
+      } catch (err) { /* Trình duyệt có thể chặn lưu ảnh trên file:// */}
+
+      function readFileAsDataURL(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onerror = () => reject(new Error('Không đọc được ảnh.'));
+          reader.onload = () => resolve(reader.result);
+          reader.readAsDataURL(file);
+        });
+      }
+      async function optimizeImage(file) {
+        const raw = await readFileAsDataURL(file);
+        const image = new Image();
+        image.src = raw;
+        try {await image.decode();} catch (err) {throw new Error('Ảnh không hợp lệ. Hãy thử JPG, PNG hoặc WebP.');}
+        const maxSide = 1800;
+        const ratio = Math.min(1, maxSide / Math.max(image.naturalWidth, image.naturalHeight));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(image.naturalWidth * ratio));
+        canvas.height = Math.max(1, Math.round(image.naturalHeight * ratio));
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return raw;
+        ctx.fillStyle = '#f6f5eb';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+        // Nén vừa phải để file HTML đã gắn ảnh không quá nặng.
+        return canvas.toDataURL('image/jpeg', 0.85);
+      }
+      document.querySelectorAll('input[data-upload-slot]').forEach(input => {
+        input.addEventListener('change', async () => {
+          const file = input.files && input.files[0];
+          if (!file) return;
+          if (!file.type.startsWith('image/')) {showStatus('Vui lòng chọn tập tin hình ảnh.'); return;}
+          const slot = input.dataset.uploadSlot;
+          try {
+            const dataUrl = await optimizeImage(file);
+            photoData[slot] = dataUrl;
+            updatePhoto(slot, dataUrl);
+            try {localStorage.setItem(localKey, JSON.stringify(photoData));}
+            catch (storageError) { /* Vẫn có thể xuất HTML với những ảnh đang chọn. */}
+            showStatus('Đã thay ảnh ' + slot + '. Bạn có thể chọn tiếp ảnh khác hoặc tải thiệp HTML đã gắn ảnh.');
+          } catch (err) {showStatus('Lỗi khi chọn ảnh: ' + err.message);}
+          input.value = '';
+        });
+      });
+
+      const exportButton = document.getElementById('export-with-photos');
+      if (exportButton) exportButton.addEventListener('click', () => {
+        const chosenCount = Object.keys(photoData).length;
+        if (!chosenCount) {showStatus('Bạn hãy chọn ít nhất một ảnh trước khi xuất thiệp.'); return;}
+        const exportNode = document.documentElement.cloneNode(true);
+        exportNode.setAttribute('data-published', 'true');
+        // Chèn ảnh thực tế đang được hiển thị vào bản HTML để chia sẻ không phụ thuộc máy người chỉnh.
+        for (const slot of photoSlotKeys) {
+          if (!photoData[slot]) continue;
+          const img = exportNode.querySelector('img[data-photo-slot="' + slot + '"]');
+          if (img) {img.setAttribute('src', photoData[slot]); img.classList.remove('missing');}
+        }
+        exportNode.querySelectorAll('.photo-edit-only').forEach(node => node.remove());
+        const markup = '<!DOCTYPE html>\n' + exportNode.outerHTML;
+        const blob = new Blob([markup], {type: 'text/html;charset=utf-8'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'thiep-cuoi-bao-van-thanh-huy-da-gan-anh.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 15000);
+        showStatus('Đã tạo file thiệp chứa ' + chosenCount + ' ảnh tự chọn. Ảnh chưa chọn vẫn dùng đường dẫn images/... cũ.');
+      });
+      /* NHẠC NỀN THIỆP CƯỚI */
+
+
+      const music = document.getElementById('bg-music');
+      const musicBtn = document.getElementById('music-btn');
+
+      music.volume = 0.;
+      music.loop = true;
+
+      // Cập nhật trạng thái nút nhạc
+      function updateMusicButton() {
+        musicBtn.textContent = music.paused ? '♫' : '❚❚';
+      }
+
+      // Tự động thử phát nhạc
+      async function autoPlayMusic() {
+        if (!music.paused) return;
+
+        try {
+          await music.play();
+        } catch (error) {
+          console.log('Trình duyệt yêu cầu tương tác để phát nhạc.');
+        }
+        updateMusicButton();
+      }
+
+      // Thử phát ngay khi tải trang
+      autoPlayMusic();
+
+      window.addEventListener('load', () => {
+        if (music.paused) autoPlayMusic();
+      });
+
+      // Nếu bị chặn, phát khi chạm hoặc nhấp vào trang lần đầu
+      function startMusicOnInteraction(e) {
+        if (musicBtn.contains(e.target)) return;
+        autoPlayMusic();
+        document.removeEventListener('pointerdown', startMusicOnInteraction);
+        document.removeEventListener('keydown', startMusicOnInteraction);
+      }
+
+      document.addEventListener('pointerdown', startMusicOnInteraction);
+      document.addEventListener('keydown', startMusicOnInteraction);
+
+      // Bật/tắt thủ công
+      musicBtn.addEventListener('click', async function (e) {
+        e.stopPropagation();
+
+        if (music.paused) {
+          await autoPlayMusic();
+        } else {
+          music.pause();
+        }
+        updateMusicButton();
+      });
+
+      music.addEventListener('play', updateMusicButton);
+      music.addEventListener('pause', updateMusicButton);
+
+
+    })();
+
+
+
+  </script>
+</body>
+
+</html>
